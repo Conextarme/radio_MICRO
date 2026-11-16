@@ -1,4 +1,7 @@
 {
-  "updated": "2026-11-09T16:58:39.070Z",
-  "ocultas": []
+  "updated": "2026-11-16T16:35:28.427Z",
+  "ocultas": [
+    "emisoras-modos.json|Melodic Radio",
+    "stations.json|MegaStar FM"
+  ]
 }
